@@ -1,62 +1,37 @@
-# Metal Scrap Classifier
+# Metal Scrap Classification using Deep Learning
 
 ## Overview
-This project focuses on classifying metal scrap using machine learning techniques. The project includes data preprocessing, model training, and evaluation to accurately classify different types of metal scrap.
 
-## Tech Stack
-- **Programming Language**: Python
-- **Frameworks and Libraries**:
-  - scikit-learn
-  - NumPy
-  - Pandas
-  - Matplotlib
-  - OpenCV
-- **Tools**:
-  - Jupyter Notebook
+This project classifies different types of metal scrap using deep learning techniques. It includes image preprocessing, model training, and performance evaluation to identify metal scrap categories from images.
+
+## Technologies Used
+
+- Python
+- TensorFlow / Keras
+- OpenCV
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
 
 ## Features
-- **Data Preprocessing**: Cleaning and preparing metal scrap data for analysis.
-- **Machine Learning Model**: Training and evaluating models to classify metal scrap.
-- **Data Visualization**: Creating visual representations of the metal scrap data.
-- **Image Analysis**: Utilizing OpenCV for image processing and feature extraction.
 
-## Data Analyzed
-The project analyzes the following data:
-- **Metal Type**: Classification of different metal types.
-- **Physical Properties**: Features such as color, texture, and shape.
-- **Image Data**: High-resolution images of metal scrap for visual analysis.
+- Image preprocessing and augmentation
+- Deep learning model for metal scrap classification
+- Model training and evaluation
+- Performance visualization
 
-## Installation
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/DEadShOtDaddy/Metal_Scrap_Classifier.git
-    ```
-2. Navigate to the project directory:
-    ```bash
-    cd Metal_Scrap_Classifier
-    ```
-3. Install the required dependencies:
-    ```bash
-    pip install -r requirements.txt
-    ```
+## Project Files
 
-## Usage
-1. Open the Jupyter Notebook:
-    ```bash
-    jupyter notebook Metal_Scrap_Sorting.ipynb
-    ```
-2. Follow the instructions in the notebook to preprocess data, train the model, and evaluate its performance.
+- `Metal_Scrap_Sorting.ipynb`
+- `scrap-classifier-2-with-augmentation.ipynb`
 
-## Contributing
-Contributions are welcome! Please follow these steps to contribute:
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature-name`).
-3. Make your changes and commit them (`git commit -m 'Add some feature'`).
-4. Push to the branch (`git push origin feature/your-feature-name`).
-5. Create a new Pull Request.
+## Results
 
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for more details.
+The trained model classifies different categories of metal scrap and helps automate the scrap sorting process using image-based classification.
 
-## Contact
-For any inquiries, please contact Malay Ayachit at [ayachit.malay@gmail.com](mailto:ayachit.malay@gmail.com).
+## Future Improvements
+
+- Improve model accuracy with larger datasets.
+- Deploy the model as a web application.
+- Add support for real-time image prediction.
